@@ -1,0 +1,6 @@
+###
+GET http://localhost:8085/client/mcp/tools
+###
+GET http://localhost:8085/client/mcp/time
+###
+GET http://localhost:8085/client/withllm

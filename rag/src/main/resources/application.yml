@@ -1,0 +1,21 @@
+spring:
+  ai:
+    ollama:
+      base-url: http://localhost:11434
+      chat:
+        options:
+          model: llama3
+    vectorstore:
+      pgvector:
+        initialize-schema: true
+  application:
+    name: rag
+  datasource:
+    url: jdbc:postgresql://localhost:5432/appdb
+    username: app
+    password: app
+server:
+  port: 8086
+logging:
+  level:
+    org.springframework.ai.chat.client.advisor: DEBUG

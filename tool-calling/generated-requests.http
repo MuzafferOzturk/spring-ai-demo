@@ -1,0 +1,5 @@
+###
+GET http://localhost:8083/chat/notool
+###
+GET http://localhost:8083/chat/withtool
+###

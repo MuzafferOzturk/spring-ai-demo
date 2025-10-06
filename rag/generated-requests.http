@@ -1,0 +1,4 @@
+###
+GET http://localhost:8086/rag?userInput=Tell me story
+###
+GET http://localhost:8086/rag?userInput=Explain Spring
